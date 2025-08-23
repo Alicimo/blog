@@ -3,5 +3,6 @@ languageCode = 'en-us'
 title = 'Words & Stuff'
 theme = 'ananke'
 
-# [params]
+[params]
+favicon = "favicon.png"
 # site_logo = "logo.webp"
