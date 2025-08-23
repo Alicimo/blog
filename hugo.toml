@@ -1,4 +1,4 @@
-baseURL = 'https://blog.alistair-martin.com/'
+baseURL = 'https://www.alistair-martin.com/blog/'
 languageCode = 'en-us'
 title = 'Words & Stuff'
 theme = 'ananke'
