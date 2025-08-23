@@ -6,3 +6,4 @@ theme = 'ananke'
 [params]
 favicon = "favicon.png"
 # site_logo = "logo.webp"
+custom_css = ["css/custom.css"]
