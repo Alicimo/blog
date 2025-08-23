@@ -1,6 +1,6 @@
 +++
 title = 'Gitlab with Private Python Modules'
-date = '2025-08-23'
+date = 2025-08-23
 draft = false
 +++
 
