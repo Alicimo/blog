@@ -28,6 +28,16 @@
             </span>
           </a>
         {{- end -}}
+        {{- with .Site.Home.OutputFormats.Get "RSS" -}}
+          <a href="{{ .RelPermalink }}" target="_blank" rel="noopener"
+             class="ananke-social-link link-transition rss link dib z-999 pt3 pt0-l mr1"
+             title="RSS Feed - Opens in a new window"
+             aria-label="RSS Feed - Opens in a new window">
+            <span class="icon">
+              {{ (resources.Get "ananke/socials/rss.svg").Content | safeHTML }}
+            </span>
+          </a>
+        {{- end -}}
       </div>
       {{ partialCached "social/follow.html" . }}
     </div>
