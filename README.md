@@ -1,6 +1,6 @@
 # Blog
 
-A Hugo static site blog using the Ananke theme, deployed to https://www.alistair-martin.com/blog/
+A Hugo static site blog using the Ananke theme, deployed to https://tiefenbacher.dev/blog/
 
 ## Development
 

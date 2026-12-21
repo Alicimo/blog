@@ -4,11 +4,11 @@
     {{ .Site.Title }}
   </a>
     <div class="flex items-center">
-      <a class="f4 fw4 hover-white no-underline white-70 pv2 ph3" href="https://alistair-martin.com">About</a>
+      <a class="f4 fw4 hover-white no-underline white-70 pv2 ph3" href="{{ "/" | absURL }}">About</a>
       <div class="ananke-socials" style="display: inline-block; padding-right: 16px;">
         {{- $linkedinIcon := resources.Get "ananke/socials/linkedin.svg" -}}
         {{- with $linkedinIcon -}}
-          <a href="http://www.linkedin.com/in/alistair-tiefenbacher-phd" target="_blank" rel="noopener"
+          <a href="https://www.linkedin.com/in/alistair-tiefenbacher-phd" target="_blank" rel="noopener"
              class="ananke-social-link link-transition linkedin link dib z-999 pt3 pt0-l mr1"
              title="LinkedIn Profile - Opens in a new window"
              aria-label="LinkedIn Profile - Opens in a new window">
