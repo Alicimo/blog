@@ -1,6 +1,6 @@
 +++
 title = 'I wanted to be an inventor'
-date = 2025-03-04
+date = 2026-12-30
 draft = false
 +++
 
